@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Takeover Sports | Contact</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="header-shell">
+      <a class="brand" href="index.html" aria-label="Takeover Sports home">
+        <span class="brand-main">Takeover</span>
+        <span class="brand-sub">Sports</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        Menu
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a class="active" href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="contact-page">
+    <section class="contact-section">
+      <div class="content-shell contact-layout">
+        <aside class="contact-visual">
+          <img src="assets/match-night-atmosphere.jpg" alt="Night-time sports scene with bright lights and an energetic match atmosphere.">
+        </aside>
+
+        <section class="contact-card" aria-labelledby="contact-title">
+          <div class="contact-copy">
+            <p class="eyebrow">Contact</p>
+            <h2 id="contact-title">Get in touch</h2>
+            <p class="contact-meta">team@takeover.com</p>
+            <p class="contact-meta">London</p>
+          </div>
+
+          <form class="contact-form" data-contact-form novalidate>
+            <label>
+              Full name
+              <input type="text" name="name" autocomplete="name" required>
+            </label>
+
+            <label>
+              Email address
+              <input type="email" name="email" autocomplete="email" required>
+            </label>
+
+            <label>
+              Subject
+              <select name="subject" required>
+                <option value="">Choose a topic</option>
+                <option value="news-tip">News tip</option>
+                <option value="feedback">Feedback</option>
+                <option value="general-enquiry">General enquiry</option>
+              </select>
+            </label>
+
+            <label>
+              Message
+              <textarea name="message" rows="6" required></textarea>
+            </label>
+
+            <div class="form-actions">
+              <p class="form-help">All sections need to be completed before the form can be submitted.</p>
+              <button class="submit-button" type="submit">Submit</button>
+            </div>
+            <p class="form-message" aria-live="polite"></p>
+          </form>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

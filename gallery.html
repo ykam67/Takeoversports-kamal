@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Takeover Sports | Gallery</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="gallery">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="header-shell">
+      <a class="brand" href="index.html" aria-label="Takeover Sports home">
+        <span class="brand-main">Takeover</span>
+        <span class="brand-sub">Sports</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        Menu
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a class="active" href="gallery.html" aria-current="page">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="gallery-page">
+    <section class="gallery-hero">
+      <div class="content-shell">
+        <div class="section-intro compact">
+          <p class="eyebrow">Gallery</p>
+          <h1>Visual storytelling for football, basketball, and cricket</h1>
+          <p>
+            The document describes an auto-playing image carousel with captions, manual controls, and mobile-friendly
+            interaction. This version keeps those same goals while improving accessibility with labelled buttons and a
+            pause control.
+          </p>
+        </div>
+
+        <section class="carousel" aria-label="Sports gallery carousel">
+          <div class="carousel-stage">
+            <button class="carousel-control prev" type="button" aria-label="Show previous image">&#8249;</button>
+
+            <figure class="carousel-slide is-active" data-slide>
+              <img class="gallery-art" src="assets/football-practice.jpg" alt="Teen football players training together on a grass pitch.">
+              <figcaption>
+                <strong>Football training session</strong>
+              </figcaption>
+            </figure>
+
+            <figure class="carousel-slide" data-slide>
+              <img class="gallery-art" src="assets/match-night-atmosphere.jpg" alt="Youth football match being played under bright evening lights.">
+              <figcaption>
+                <strong>Match night atmosphere</strong>
+              </figcaption>
+            </figure>
+
+            <figure class="carousel-slide" data-slide>
+              <img class="gallery-art" src="assets/basketball-drill.jpg" alt="Young players taking part in a basketball drill session.">
+              <figcaption>
+                <strong>Basketball drill session</strong>
+              </figcaption>
+            </figure>
+
+            <figure class="carousel-slide" data-slide>
+              <img class="gallery-art" src="assets/outdoor-court.jpg" alt="Outdoor court scene with players and a warm evening sky.">
+              <figcaption>
+                <strong>Outdoor court energy</strong>
+              </figcaption>
+            </figure>
+
+            <figure class="carousel-slide" data-slide>
+              <img class="gallery-art" src="assets/cricket-kids.jpg" alt="Children playing cricket together on an open field.">
+              <figcaption>
+                <strong>Cricket in play</strong>
+              </figcaption>
+            </figure>
+
+            <figure class="carousel-slide" data-slide>
+              <img class="gallery-art" src="assets/fut-training-session.jpg" alt="Football training session with players moving into position.">
+              <figcaption>
+                <strong>Team practice focus</strong>
+              </figcaption>
+            </figure>
+
+            <button class="carousel-control next" type="button" aria-label="Show next image">&#8250;</button>
+          </div>
+
+          <div class="carousel-toolbar">
+            <button class="pause-toggle" type="button" aria-pressed="false">Pause autoplay</button>
+            <p class="carousel-status" aria-live="polite">Showing 1 of 6</p>
+          </div>
+
+          <div class="carousel-thumbs" role="tablist" aria-label="Select gallery image">
+            <button class="thumb is-active" type="button" role="tab" aria-selected="true" aria-label="Show football training session" data-thumb="0"><img src="assets/football-practice.jpg" alt=""></button>
+            <button class="thumb" type="button" role="tab" aria-selected="false" aria-label="Show match night atmosphere" data-thumb="1"><img src="assets/match-night-atmosphere.jpg" alt=""></button>
+            <button class="thumb" type="button" role="tab" aria-selected="false" aria-label="Show basketball drill session" data-thumb="2"><img src="assets/basketball-drill.jpg" alt=""></button>
+            <button class="thumb" type="button" role="tab" aria-selected="false" aria-label="Show outdoor court energy" data-thumb="3"><img src="assets/outdoor-court.jpg" alt=""></button>
+            <button class="thumb" type="button" role="tab" aria-selected="false" aria-label="Show cricket in play" data-thumb="4"><img src="assets/cricket-kids.jpg" alt=""></button>
+            <button class="thumb" type="button" role="tab" aria-selected="false" aria-label="Show team practice focus" data-thumb="5"><img src="assets/fut-training-session.jpg" alt=""></button>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
